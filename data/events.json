@@ -1,0 +1,13 @@
+{
+  "events": [
+    {
+      "id": "2980e9a5-6e09-41c1-9093-6b1779f75c80",
+      "date": "2025-09-27",
+      "time": "10:00",
+      "title": "reunion jefes de la cámara de comercio",
+      "priority": "high",
+      "done": false,
+      "createdAt": 1758893156521
+    }
+  ]
+}

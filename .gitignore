@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+logs
+*.log
+logs/*
+
+# Archivos de pruebas de Jest
+coverage/
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Archivos de compilación (si llegas a usar build)
+dist/
+build/
